@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Minion Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="left">
+        <img src="minion.jpg" alt="Minion Pool" />
+      </div>
+
+      <div class="right">
+        <h2>Welcome Back To Minion World</h2>
+        <p class="subtitle">
+          build your system effortlessly without powerful component library.
+        </p>
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Email"
+          onkeyup="cekInput()"
+        />
+        <input
+          type="password"
+          id="password"
+          placeholder="Password"
+          onkeyup="cekInput()"
+        />
+
+        <a href="#" class="forgot" onclick="lupaPassword()">Forgot Password?</a>
+
+        <button onclick="login()">Login</button>
+      </div>
+    </div>
+
+    <!-- JavaScript External -->
+    <script src="main.js"></script>
+  </body>
+</html>
